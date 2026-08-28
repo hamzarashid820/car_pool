@@ -1,0 +1,277 @@
+# ========================================
+# MISC FILES
+# ========================================
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.tmp
+*.cache
+*.lock
+Thumbs.db
+
+# ========================================
+# IDE FILES
+# ========================================
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+android/.gradle/
+android/local.properties
+android/*.iml
+android/app/*.iml
+android/app/.gradle/
+android/app/local.properties
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ========================================
+# FLUTTER / DART RELATED
+# ========================================
+
+# Dart/Flutter tools
+.dart_tool/
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Flutter generated files
+**/ios/Flutter/.last_build_id
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-selected-version
+
+# Web related
+**/web/
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# ========================================
+# ANDROID RELATED
+# ========================================
+
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/app/build/
+/android/build/
+/android/.gradle/
+/android/gradle/
+/android/local.properties
+/android/*.iml
+/android/*.kt
+/android/.idea/
+/android/captures/
+
+# Keystore files (API keys)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.p8
+key.properties
+keystore.properties
+
+# ========================================
+# iOS RELATED
+# ========================================
+
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner/Pods/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Flutter/flutter_assets/
+ios/ServiceDefinitions.json
+ios/Runner/GoogleService-Info.plist
+
+# ========================================
+# MACOS RELATED
+# ========================================
+
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/Generated.xcconfig
+macos/Flutter/ephemeral/
+macos/Runner.xcworkspace/xcuserdata/
+macos/Runner.xcodeproj/xcuserdata/
+macos/Runner/GeneratedPluginRegistrant.swift
+
+# ========================================
+# WINDOWS RELATED
+# ========================================
+
+windows/Flutter/GeneratedPluginRegistrant.*
+windows/Flutter/ephemeral/
+windows/Runner/GeneratedPluginRegistrant.*
+windows/Runner/Debug/
+windows/Runner/Release/
+windows/Runner/GeneratedPluginRegistrant.cc
+windows/Runner/GeneratedPluginRegistrant.h
+
+# ========================================
+# LINUX RELATED
+# ========================================
+
+linux/Flutter/GeneratedPluginRegistrant.*
+linux/Flutter/ephemeral/
+
+# ========================================
+# ENVIRONMENT & SECRETS
+# ========================================
+
+.env
+.env.*
+*.env
+.env.local
+.env.production
+.env.development
+.env.staging
+secrets/
+secrets.*
+keys/
+keys.*
+credentials.json
+firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+
+# ========================================
+# DEPENDENCY & PACKAGE FILES
+# ========================================
+
+pubspec.lock
+
+# ========================================
+# FIREBASE SPECIFIC
+# ========================================
+
+firebase.json
+.firebase/
+.gcloud/
+.google/
+serviceAccountKey.json
+
+# ========================================
+# TEST & COVERAGE
+# ========================================
+
+*.coverage
+*.test
+test/.test_cache/
+.coverage/
+test_report/
+coverage/
+*.lcov
+*.info
+
+# ========================================
+# DEPLOYMENT / BUILD OUTPUT
+# ========================================
+
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+*.snapshot
+*.arm64
+*.so
+*.dylib
+*.dll
+*.pdb
+*.exe
+*.msi
+
+# ========================================
+# DATABASES
+# ========================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ========================================
+# LOGS & TEMP FILES
+# ========================================
+
+logs/
+*.log
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+*~
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================================
+# BACKUP FILES
+# ========================================
+
+*.bak
+*.backup
+*.old
+*.orig
+
+# ========================================
+# OS SPECIFIC
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Windows
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Linux
+.directory
+*.swp
+*.swo
+*~
